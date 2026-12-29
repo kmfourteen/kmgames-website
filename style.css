@@ -1,0 +1,44 @@
+/* The look of the game's menus: night over the loch, parchment, brass and the clan's tartan. No outside fonts or scripts. */
+@font-face { font-family: Uncial; src: url(font/UncialAntiqua-Regular.ttf); font-display: swap; }
+:root { --night: #0d131f; --slate: #262d34; --parchment: #ead9b5; --ink: #33251b; --cream: #f4ead3; --brass: #d9a441; --loch: #1d5870; --moss: #3f6b35; }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--night); color: var(--cream); color-scheme: dark; font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+h1, h2 { font-family: Uncial, Georgia, serif; font-weight: 400; line-height: 1.1; margin: 0 0 .5em; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 6vw, 3.25rem); }
+h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
+h3 { font-size: 1.15rem; margin: 0 0 .3em; }
+p { margin: 0 0 1em; max-width: 62ch; }
+.band { padding: clamp(36px, 6vw, 80px) max(5vw, 18px); }
+.in { max-width: 1160px; margin: 0 auto; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; padding: 10px max(5vw, 18px); background: var(--slate); }
+nav a { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav a:first-child { margin-right: auto; font-family: Uncial, Georgia, serif; font-size: 1.25rem; }
+nav img { width: 40px; height: 40px; border-radius: 6px; }
+.hero { position: relative; display: grid; align-items: end; min-height: min(86vh, 800px); background: var(--night) url(img/loch.webp) 58% 40% / cover; }
+.hero > div { padding: 110px max(5vw, 18px) 34px; background: linear-gradient(transparent, #0d131fd9 45%, var(--night)); }
+.hero img { width: 92px; border-radius: 21px; margin-bottom: 16px; }
+.hero p { font-size: 1.15rem; }
+.tag { display: inline-block; margin: 6px 0 0; padding: 11px 20px; background: var(--moss); border: 2px solid var(--brass); border-radius: 7px; font-weight: 600; text-decoration: none; }
+.tartan { height: 18px; border-block: 2px solid var(--brass); background:
+  repeating-linear-gradient(90deg, #f0cf5a99 0 7px, transparent 7px 30px, #9fd3e099 30px 33px, transparent 33px 58px),
+  linear-gradient(#3b8a86 0 60%, #2f716f 60%); }
+.parchment { background: var(--parchment); color: var(--ink); color-scheme: light; }
+.loch { background: var(--loch); }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: clamp(24px, 5vw, 72px); align-items: center; }
+.phone { width: min(100%, 320px); margin: 0 auto; border: 9px solid #15181c; border-radius: 38px; box-shadow: 0 0 0 2px var(--brass); }
+.phones { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 30px; }
+figure { margin: 0; } figcaption { margin-top: 16px; text-align: center; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 26px 44px; }
+.facts p { margin: 0; }
+footer { background: var(--slate); }
+footer p { margin: 0; } footer .in { display: flex; flex-wrap: wrap; gap: 8px 26px; align-items: center; }
+footer a { display: inline-block; padding: 9px 0; }
+.text h1 { margin-bottom: .4em; } .text h2 { font-family: inherit; font-weight: 700; font-size: 1.25rem; margin: 1.8em 0 .4em; }
+.text li { margin: .4em 0; max-width: 60ch; } .text .in { max-width: 760px; }
+mark { background: #ffe08a; color: #33251b; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
